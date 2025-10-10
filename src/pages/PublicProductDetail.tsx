@@ -1,11 +1,10 @@
-import { useNavigate, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 
 function PublicProductDetail() {
-  const navigate = useNavigate();
   const { id } = useParams();
 
-  // Mock product data - in real app, this would come from an API
   const product = {
+    id: id || '1',
     name: "Lavender Bliss Soap",
     price: "$8.99",
     description: [
