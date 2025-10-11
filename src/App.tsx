@@ -9,7 +9,7 @@ import PublicProductDetail from './pages/PublicProductDetail';
 
 function App() {
   return (
-    <Router>
+    <Router basename="/SME-Sharable-Store-Platform">
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/create-store" element={<CreateStore />} />
